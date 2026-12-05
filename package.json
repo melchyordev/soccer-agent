@@ -14,15 +14,15 @@
   },
   "dependencies": {
     "agents": "0.34.1",
-    "ai": "7.0.183",
-    "resend": "6.40.1"
+    "ai": "7.0.187",
+    "resend": "6.41.0"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
     "husky": "9.1.7",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "typescript": "7.0.2",
-    "wrangler": "4.168.0"
+    "wrangler": "4.170.0"
   }
 }
