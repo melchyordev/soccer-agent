@@ -5,5 +5,5 @@ export default defineConfig({
   sortPackageJson: {
     sortScripts: true,
   },
-  ignorePatterns: ["worker-configuration.d.ts"],
+  ignorePatterns: [".cloudflare/types/index.d.ts"],
 });
